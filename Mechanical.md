@@ -67,13 +67,5 @@ All parts are designed for PLA using FDM printing. Recommended parameters:
 
 ---
 
-## 📎 To Be Added
-
-- [ ] **Technical drawings** of each part
-- [ ] **Exploded assembly diagram**
-- [ ] **Stress analysis or CAD simulation (optional)**
-
----
-
 🔗 STL files are available in the [Gimbus 2000/Mecatronique/V4](https://github.com/BuzzLaiclere03/BallUS/tree/ddb4dff3ed276ee2c41afeb3b61094a39731329f/Gimbus%202000/Mecatronique) directory on GitHub.
 
