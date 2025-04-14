@@ -37,7 +37,7 @@ The arms are responsible for movement on each axis. They are mounted in series t
 - [CAM HOLDER stl file](https://github.com/BuzzLaiclere03/BallUS/blob/main/Gimbus%202000/Mecatronique/V4/CAM%20holder.stl)
 
 ### 🔹 Touchscreen Holder 
-This holder is designed to securely mount the 7" Waveshare HDMI touchscreen, providing stable support for the display in your project setup.
+This holder is designed to securely mount the 7" screen, providing stable support for the display in your project setup.
 The touchscreen is the 7" Waveshare HDMI Capacitive Touchscreen LCD (C) – 1024×600 resolution, IPS display, low power consumption, with HDMI interface (SKU: 11199).
 
 
