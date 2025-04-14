@@ -28,6 +28,10 @@
 
 ![image](https://github.com/user-attachments/assets/864b149b-3b55-4eb7-860a-3228a0b4ba5b)
 
+## 🧩 Assembly Instructions
+
+1. 
+
 ## 📄 Resources
 
 - [Electrical Schematics (PDF)](#)
