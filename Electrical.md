@@ -26,7 +26,7 @@
 
 ## 📊 Communication Block Diagram
 
-*(Insert a block diagram showing IMU, motors, controller, and Pi here)*
+![image](https://github.com/user-attachments/assets/864b149b-3b55-4eb7-860a-3228a0b4ba5b)
 
 ## 📄 Resources
 
