@@ -65,7 +65,7 @@ All parts are designed for PLA using FDM printing. Recommended parameters:
 4. Add the second XM430 motor to the end of Arm1 using M2.5 screws.
 5. Attach Arm2 similarly and mount the final XL430 motor using M2.5 screws.
 6. Fix the camera and its support using M2 screws.
-7. Complete the electrical connections between modules.
+7. For the electrical connections and further assembly, refer to the [Electrical Assembly Guide](https://github.com/your-username/your-repo/wiki/Electrical).
 
 ---
 
