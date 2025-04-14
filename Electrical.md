@@ -31,8 +31,3 @@
 ## 🧩 Assembly Instructions
 
 1. 
-
-## 📄 Resources
-
-- [Electrical Schematics (PDF)](#)
-- [Dynamixel Datasheets](#)
