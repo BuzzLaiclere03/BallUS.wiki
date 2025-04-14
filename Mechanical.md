@@ -40,6 +40,7 @@ The arms are responsible for movement on each axis. They are mounted in series t
 This holder is designed to securely mount the 7" Waveshare HDMI touchscreen, providing stable support for the display in your project setup.
 
 ![image](https://github.com/user-attachments/assets/fd573cf1-0a4d-4e10-afaf-f5f3c15f7d1b)
+- [Screen Holder STL file](https://github.com/BuzzLaiclere03/BallUS/tree/fc034d3da3b0548a86be4adbb80f8915077dc3d7/Gimbus%202000/Mecatronique/Ecran/V2)
 
 ---
 
