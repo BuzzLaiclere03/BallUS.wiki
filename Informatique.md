@@ -1,63 +1,68 @@
-# 💻 Documentation technique – Informatique
+# 💻 Software Documentation
 
-## 🎮 2.2.3 Modes d'opération
+## 🎮 2.2.3 Operating Modes
 
-- **Mode stabilisation** (caméra stable malgré les mouvements)
-- **Mode manuel** (contrôle par l’utilisateur via HMI)
-- **Mode suivi d’objet** (tracking par vision artificielle)
-
----
-
-### 🎯 2.2.3.1 Stabilisation
-
-- Lecture des angles d’Euler avec GY-521 + `MPU6050_light`
-- Filtre complémentaire intégré à la librairie
-- Utilisation des quaternions :
-  - Pour éviter les gimbal locks
-  - Calculs robustes des corrections à appliquer
-
-#### 📌 Fonctions principales :
-
-- `updateMotorPosition()` : calcule les corrections pour chaque moteur
-- `eulerToQuaternion()` : convertit les angles d’Euler en quaternions
+- **Stabilization Mode** – keeps the camera steady
+- **Manual Mode** – angle input via HMI
+- **Object Tracking Mode** – automatically follows a selected object
 
 ---
 
-### 🖥️ 2.2.3.2 Interface utilisateur HMI
+### 🎯 2.2.3.1 Camera Stabilization
 
-- Codée en **PySide6** (Qt pour Python), exécutée sur Raspberry Pi 5
-- Deux écrans :
-  - **HDMI0** : panneau de contrôle (photos, vidéos, sélection des modes)
-  - **HDMI1** : retour vidéo caméra
+- Euler angles are read using the `MPU6050_light` library
+- Complementary filter is used for noise reduction
+- **Quaternions** are used instead of Euler angles to avoid gimbal lock
 
-#### 🎛️ Fonctionnalités
+#### 📌 Key Functions
 
-- Sélection du mode (manuel, stabilisation, home, suivi)
-- Entrée d’angles en mode manuel (-180 à 180°)
-- Détection d’objet configurable avec facteur de confiance (potentiomètre)
-- Communication série bidirectionnelle à 10 Hz
+- `updateMotorPosition()`: calculates corrective angles
+- `eulerToQuaternion()`: converts Euler angles into quaternions
+- Quaternion structure includes:
+  - Inverse calculation
+  - Multiplication
+  - Conversion to Euler angles
+  - Normalization
 
 ---
 
-### 🎯 2.2.3.3 Suivi d'objet (YOLOv8)
+### 🖥️ 2.2.3.2 Human-Machine Interface (HMI)
 
-- Implémentation dans l’interface HMI (Python)
-- Modèle YOLOv8 (Ultralytics) converti en **NCNN**
-- Traitement sur Raspberry Pi 5 :
-  - Résolution 320x320 px
-  - Débit : 15 à 30 FPS
+- Built with **PySide6** (Qt in Python) and runs on Raspberry Pi 5
+- Two HDMI outputs:
+  - **HDMI0**: control panel (GUI with buttons and menus)
+  - **HDMI1**: camera video feed
 
-#### 🔄 Fonctionnement
+#### 🎛️ Features
 
-1. Capture image par caméra
-2. Traitement YOLOv8
-3. Détection et centrage de l’objet sélectionné
-4. Calcul des angles à corriger (trigonométrie avec FOV)
-5. Transmission à l’Arduino via port série
-6. Lissage des angles (filtre RII)
-7. Mouvements moteurs Pitch + Yaw
+- Capture photos and videos
+- Mode selection: Manual, Stabilization, Home, Object Tracking
+- Manual input: angles from -180 to 180 with decimals
+- Object tracking menu includes:
+  - Object type selection
+  - Confidence factor slider (linear potentiometer)
 
-## 📉 Schéma bloc (vision, HMI, contrôle moteur)
+Data is sent at **10 Hz** via serial connection to the Arduino, which returns current motor orientation for display on the HMI.
 
-![image](https://github.com/user-attachments/assets/76f49596-05ac-4cc3-912c-775d70f65f0a)
+---
+
+### 🎯 2.2.3.3 Object Tracking
+
+- Integrated directly in the HMI (Python)
+- Uses **YOLOv8 (Ultralytics)** model converted to **NCNN** for optimization
+- Camera captures video, which is flipped for correct orientation
+
+#### 🔄 Workflow
+
+1. Frame captured by camera  
+2. YOLOv8 runs object detection (resolution: 320x320)  
+3. Detected object(s) are outlined and averaged if multiple  
+4. Angles needed to center the object are calculated using FOV and trigonometry  
+5. Angles sent via serial to Arduino  
+6. Arduino smooths angles using 2-coefficient IIR filter  
+7. Pitch and Yaw motors adjust to follow the object  
+
+## 📉 Vision & Communication Block Diagram
+
+*(Insert a visual block diagram showing vision system, angle calculation, and communication with motors)*
 
