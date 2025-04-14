@@ -33,8 +33,8 @@
 - Two HDMI outputs:
   - **HDMI0**: control panel (GUI with buttons and menus)
   - **HDMI1**: camera video feed
-- USB input, touch screen
-- Camera input, Camera Module 3
+- **USB input**, touch screen
+- **Camera input**, Camera Module 3
 
 #### 🎛️ Features
 
