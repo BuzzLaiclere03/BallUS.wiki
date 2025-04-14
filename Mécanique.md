@@ -1,45 +1,62 @@
-# 🔩 Documentation technique – Mécanique
+# 🛠️ Mechanical Documentation
 
-## 🏗️ 2.1 Architecture globale
+## Overview
 
-Le Gimbus2000 repose sur une architecture à **trois degrés de liberté** : roll, pitch et yaw. Chaque axe est articulé et isolé pour permettre une stabilisation optimale.
+The Gimbus2000 is composed of a 3-axis articulated structure allowing rotation around the roll, pitch, and yaw axes. This setup isolates undesired movements, ensuring the camera remains stable and correctly oriented despite the movements of the base.
 
-### 2.1.1 La base
+---
 
-- Point d’ancrage structurel
-- Support du Raspberry Pi pour un câblage court et une meilleure maniabilité
+## 📐 Structure and Modules
 
-### 2.1.2 Le manche
+### 🔹 Base
+The base provides a stable foundation for the entire system. It keeps the gimbal upright and supports the Raspberry Pi near the handle, minimizing wiring length and improving handling.
 
-- Relie la base aux bras articulés
-- Intègre l’IMU et le contrôleur OpenRB
-- Optimisé pour une bonne répartition des masses
+- [Base STL file](https://github.com/your-username/your-repo-name/blob/main/Gimbus%202000/Mecatronique/V4/Base.stl)
 
-### 2.1.3 Les bras
+### 🔹 Handle
+The handle connects the base to the moving structure. It houses the IMU and OpenRB controller. Its vertical orientation promotes balanced mass distribution and central integration.
 
-- Trois bras montés en série
-- Mouvement autour de chacun des axes
-- Forme étudiée pour permettre le dégagement et une stabilité maximale
+- [Handle STL file](https://github.com/your-username/your-repo-name/blob/main/Gimbus%202000/Mecatronique/V4/Handle.stl)
 
-## 🧱 2.2.1 Impression 3D & assemblage
+### 🔹 Arms
+The arms are responsible for movement on each axis. They are mounted in series to allow full 3D compensation. Their design provides ample clearance for free rotation.
 
-- Matériau : PLA
-- Paramètres recommandés :  
-  `3 murs, 5 plafonds, 3 planchers, 8% de remplissage cubique`
-- Pas de support pour la poignée, la base et le support caméra  
-  Supports requis pour les bras (près de la base)
+- [Arm1 STL file](https://github.com/BuzzLaiclere03/BallUS/tree/ddb4dff3ed276ee2c41afeb3b61094a39731329f/Gimbus%202000/Mecatronique/V4/V4%20-%20Arm1_V2.stl)
+- [Arm2 STL file](https://github.com/BuzzLaiclere03/BallUS/tree/ddb4dff3ed276ee2c41afeb3b61094a39731329f/Gimbus%202000/Mecatronique/V4/V4%20-%20Arm2_V2.stl)
 
-### 🔧 Assemblage
+---
 
-1. Installer le contrôleur et l’IMU dans la poignée
-2. Fixer le premier moteur (XM430)
-3. Monter le premier bras
-4. Répéter pour le second bras
-5. Installer le XL430 en bout de chaîne avec la caméra
+## 🖨️ 3D Printing Parameters
 
-## 📐 Dessins techniques
+All parts are designed for PLA using FDM printing. Recommended parameters:
+- **Walls**: 3  
+- **Top Layers**: 5  
+- **Bottom Layers**: 3  
+- **Infill**: 8% cubic
 
-*(Insérer ici ou lier les fichiers STL/dessins techniques)*
+> ❗ Note: The handle, base, and camera mount do **not** require supports. The arms **do** need supports near their base.
 
-- [Lien vers dessins techniques](#)
-- [Fichiers STL](Gimbus 2000/Mecatronique/V4)
+---
+
+## 🧩 Assembly Instructions
+
+1. Mount the OpenRB controller and IMU inside the handle using M3 screws.
+2. Install the first XM430 motor in the handle.
+3. Attach Arm1 to this motor using M2 screws.
+4. Add the second XM430 motor to the end of Arm1 using M2.5 screws.
+5. Attach Arm2 similarly and mount the final XL430 motor using M2.5 screws.
+6. Fix the camera and its support using M2 screws.
+7. Complete the electrical connections between modules.
+
+---
+
+## 📎 To Be Added
+
+- [ ] **Technical drawings** of each part
+- [ ] **Exploded assembly diagram**
+- [ ] **Stress analysis or CAD simulation (optional)**
+
+---
+
+🔗 STL files are available in the [Gimbus 2000/Mecatronique/V4](https://github.com/BuzzLaiclere03/BallUS/tree/ddb4dff3ed276ee2c41afeb3b61094a39731329f/Gimbus%202000/Mecatronique) directory on GitHub.
+
