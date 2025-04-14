@@ -13,14 +13,14 @@ The base provides a stable foundation for the entire system. It keeps the gimbal
 ![image](https://github.com/user-attachments/assets/21e03300-9147-4163-bd12-ce32d33bc566)
 
 
-- [Base STL file](https://github.com/your-username/your-repo-name/blob/main/Gimbus%202000/Mecatronique/V4/Base.stl)
+- [Base STL file](https://github.com/BuzzLaiclere03/BallUS/blob/01b9473e38271e267f7c1342c49b6256f5434466/Gimbus%202000/Mecatronique/V4/Base.stl)
 
 ### 🔹 Handle
 The handle connects the base to the moving structure. It houses the IMU and OpenRB controller. Its vertical orientation promotes balanced mass distribution and central integration.
 ![image](https://github.com/user-attachments/assets/d5b27191-f4fb-4a6a-9ef4-11d977187713)
 
 
-- [Handle STL file](https://github.com/your-username/your-repo-name/blob/main/Gimbus%202000/Mecatronique/V4/Handle.stl)
+- [Handle STL file](https://github.com/BuzzLaiclere03/BallUS/blob/01b9473e38271e267f7c1342c49b6256f5434466/Gimbus%202000/Mecatronique/V4/Handle.stl)
 
 ### 🔹 Arms
 The arms are responsible for movement on each axis. They are mounted in series to allow full 3D compensation. Their design provides ample clearance for free rotation.
