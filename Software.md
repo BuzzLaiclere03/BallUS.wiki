@@ -35,6 +35,10 @@
   - **HDMI1**: camera video feed
 - **USB input**, touch screen
 - **Camera input**, Camera Module 3
+To check if the camera is well played, in the terminal (require the library libcamera) :
+  ```bash
+  rpicam-hello
+
 
 #### 🎛️ Features
 
@@ -167,9 +171,11 @@ To view debugging messages or interact with the microcontroller via the serial p
    qtcreator
 4. **Open project**
    Select "open project" in the menu and open the BallUS/HMI-GIMBALL/window.pyproject
-5. **Gimball setup**
+5. **Configure Build Settings**
+   Select the rith build driectory, virtual environment and working directory
+6. **Gimball setup**
    Plug the gimball's arduino in the bottom USB 3.0(blue) 
-6. **Execute HMI**
+7. **Execute HMI**
    Press play
 
 
