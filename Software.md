@@ -5,6 +5,7 @@
 - **Stabilization Mode** – keeps the camera steady
 - **Manual Mode** – angle input via HMI
 - **Object Tracking Mode** – automatically follows a selected object
+- **Home Mode** - return to home position
 
 ---
 
@@ -32,6 +33,8 @@
 - Two HDMI outputs:
   - **HDMI0**: control panel (GUI with buttons and menus)
   - **HDMI1**: camera video feed
+- USB input, touch screen
+- Camera input, Camera Module 3
 
 #### 🎛️ Features
 
@@ -42,7 +45,8 @@
   - Object type selection
   - Confidence factor slider (linear potentiometer)
 
-Data is sent at **10 Hz** via serial connection to the Arduino, which returns current motor orientation for display on the HMI.
+Data is sent at **10 Hz** via serial connection to the Arduino, sent selected mode and seized angle, for the HMI 
+Data is received via serial connection to the Arduino, receive current motor orientation for display on the HMI.
 
 ---
 
