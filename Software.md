@@ -71,30 +71,33 @@ Data is received via serial connection to the Arduino, receive current motor ori
 ![Communication (1)](https://github.com/user-attachments/assets/e90149f2-5fe9-4470-9f54-42598ad69daa)
 
 
-## 🧑‍💻 Arduino Code Deployment (OpenRB / Microcontroller)
-# 🚀 PlatformIO Installation Guide
+🧑‍💻 Arduino Code Deployment (OpenRB / Microcontroller)
+🚀 PlatformIO Installation Guide
+1. Install Visual Studio Code (VSCode)
+Download VSCode: Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the version that matches your operating system (Windows, macOS, or Linux).
 
-## 1. Install Visual Studio Code (VSCode)
+Install VSCode: Follow the installation instructions based on your OS.
 
-- **Download VSCode**: Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the version that matches your operating system (Windows, macOS, or Linux).
-- **Install VSCode**: Follow the installation instructions based on your OS.
+2. Install PlatformIO IDE Extension
+Open VSCode.
 
-## 2. Install PlatformIO IDE Extension
+Go to the Extensions view: Click the Extensions icon on the left sidebar or press Ctrl+Shift+X.
 
-- **Open VSCode**.
-- **Go to the Extensions view**: Click the Extensions icon on the left sidebar or press `Ctrl+Shift+X`.
-- **Search for PlatformIO**: In the Extensions search bar, type `PlatformIO`.
-- **Install PlatformIO**: Click on the `PlatformIO IDE` extension and click **Install**. Once installed, restart VSCode.
+Search for PlatformIO: In the Extensions search bar, type PlatformIO.
 
-## 3. Clone the GitHub Repository
+Install PlatformIO: Click on the PlatformIO IDE extension and click Install. Once installed, restart VSCode.
 
+3. Clone the GitHub Repository
 To download the project from GitHub, clone it to your local machine.
 
-- **Open your terminal**: (Command Prompt on Windows, Terminal on macOS/Linux).
-- **Run the following command** to clone the repository:
-  ```bash
-  git clone https://github.com/BuzzLaiclere03/BallUS.git
+Open your terminal: (Command Prompt on Windows, Terminal on macOS/Linux).
 
+Run the following command to clone the repository:
+
+bash
+Copy
+Edit
+git clone https://github.com/BuzzLaiclere03/BallUS.git
 4. Open the Project in VSCode with PlatformIO
 Once the repository is cloned, follow these steps to open the project in VSCode:
 
@@ -135,7 +138,6 @@ Check for Errors: If there are any errors, they will be displayed in the Termina
 To view debugging messages or interact with the microcontroller via the serial port:
 
 Open the Serial Monitor: Click the Monitor button in the bottom bar of PlatformIO to open the Serial Monitor.
-
 
 ### 📤 Uploading Firmware to OpenRB (Arduino)
 
