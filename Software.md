@@ -66,3 +66,29 @@ Data is sent at **10 Hz** via serial connection to the Arduino, which returns cu
 
 *(Insert a visual block diagram showing vision system, angle calculation, and communication with motors)*
 
+## 🧪 Software Setup & Deployment Instructions
+
+### 🔧 Library Installation (Arduino / PlatformIO)
+
+Before uploading the firmware to the microcontrollers, make sure the following libraries are installed:
+
+#### 📦 Required Libraries:
+- `MPU6050_light` – for IMU data acquisition
+- `Dynamixel2Arduino` – for controlling Dynamixel motors
+- `SoftwareSerial` – if needed for alternative serial communication
+- `ArduinoJson` – for structured serial communication (optional)
+- `Wire` – for I2C communication (comes pre-installed)
+
+Install them via the Arduino Library Manager or add them to your `platformio.ini` if you're using PlatformIO.
+
+Example `platformio.ini` (for OpenRB):
+```ini
+[env:openrb]
+platform = atmelmegaavr
+board = OpenRB-150
+framework = arduino
+lib_deps = 
+    adafruit/MPU6050_light
+    ROBOTIS-Dynamixel/Dynamixel2Arduino
+
+
