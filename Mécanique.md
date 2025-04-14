@@ -42,4 +42,4 @@ Le Gimbus2000 repose sur une architecture à **trois degrés de liberté** : rol
 *(Insérer ici ou lier les fichiers STL/dessins techniques)*
 
 - [Lien vers dessins techniques](#)
-- [Fichiers STL](#)
+- [Fichiers STL](Gimbus 2000/Mecatronique/V4)
