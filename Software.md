@@ -68,6 +68,22 @@ Data is sent at **10 Hz** via serial connection to the Arduino, which returns cu
 
 
 ## 🧑‍💻 Arduino Code Deployment (OpenRB / Microcontroller)
+🚀 PlatformIO Installation Guide
+1. Install Visual Studio Code (VSCode)
+Download VSCode: Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the version that matches your operating system (Windows, macOS, or Linux).
+
+Install VSCode: Follow the installation instructions based on your OS.
+
+2. Install PlatformIO IDE Extension
+Open VSCode.
+
+Go to the Extensions view (click the Extensions icon on the left sidebar or press Ctrl+Shift+X).
+
+Search for PlatformIO: In the Extensions search bar, type PlatformIO.
+
+Install PlatformIO: Click on the PlatformIO IDE extension and click Install.
+
+Once installed, restart VSCode.
 
 ### 📤 Uploading Firmware to OpenRB (Arduino)
 
