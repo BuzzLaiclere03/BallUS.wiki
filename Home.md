@@ -4,7 +4,7 @@ Welcome to the official wiki for **Gimbus2000**, a 3-axis intelligent and stable
 
 ## 📚 Project Pages
 
-- [🔩 Mechanical](./Mechanical.md)
+- [🔩 Mechanical](Mechanical)
 - [⚡ Electrical](./Electrical.md)
 - [💻 Software](./Software.md)
 
