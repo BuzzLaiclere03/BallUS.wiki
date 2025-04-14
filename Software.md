@@ -66,29 +66,33 @@ Data is sent at **10 Hz** via serial connection to the Arduino, which returns cu
 
 *(Insert a visual block diagram showing vision system, angle calculation, and communication with motors)*
 
-## 🧪 Software Setup & Deployment Instructions
+## 🧑‍💻 Arduino Code Deployment (OpenRB / Microcontroller)
 
-### 🔧 Library Installation (Arduino / PlatformIO)
+### 📤 Uploading Firmware to OpenRB (Arduino)
 
-Before uploading the firmware to the microcontrollers, make sure the following libraries are installed:
+1. Open the Arduino IDE or PlatformIO.
+2. Select the correct board configuration for the OpenRB (e.g., OpenRB-150 or similar).
+3. Connect the OpenRB to your computer via USB.
+4. Upload the main gimbal firmware, which includes:
+   - IMU data acquisition (using MPU6050)
+   - Motor control for Dynamixel motors
+   - Motor feedback and stabilization logic
 
-#### 📦 Required Libraries:
-- `MPU6050_light` – for IMU data acquisition
-- `Dynamixel2Arduino` – for controlling Dynamixel motors
-- `SoftwareSerial` – if needed for alternative serial communication
-- `ArduinoJson` – for structured serial communication (optional)
-- `Wire` – for I2C communication (comes pre-installed)
+## 🖥️ Raspberry Pi Setup (HMI & Camera Object Tracking)
 
-Install them via the Arduino Library Manager or add them to your `platformio.ini` if you're using PlatformIO.
+### 📤 Setting up the HMI Interface on Raspberry Pi
 
-Example `platformio.ini` (for OpenRB):
-```ini
-[env:openrb]
-platform = atmelmegaavr
-board = OpenRB-150
-framework = arduino
-lib_deps = 
-    adafruit/MPU6050_light
-    ROBOTIS-Dynamixel/Dynamixel2Arduino
+1. **Prepare the Raspberry Pi:**
+   - Flash Raspberry Pi OS to an SD card (use Raspberry Pi Imager or Balena Etcher).
+   - Connect the Raspberry Pi to a monitor, keyboard, mouse, and a power supply.
+   - Make sure you have a stable internet connection (via WiFi or Ethernet).
+
+2. **Install Required Software:**
+   Open a terminal on your Raspberry Pi and install Python 3 along with the necessary libraries:
+   ```bash
+   sudo apt update
+   sudo apt install python3 python3-pip python3-opencv
+   sudo apt install libopencv-dev
+
 
 
