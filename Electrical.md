@@ -68,12 +68,13 @@
 <hr data-start="819" data-end="822" class="">
 <h3 data-start="824" data-end="849" class="">🧭 IMU (e.g., GY-521)</h3>
 <div class="pointer-events-none relative left-[50%]! flex w-[100cqw] translate-x-[-50%] justify-center *:pointer-events-auto"><div class="tableContainer horzScrollShadows">
-IMU Pin | OpenRB-150 Pin
--- | --
-VCC | 3.3V or 5V
-GND | GND
-SCL | D12
-SDA | D11
+
+IMU (e.g., GY-521) VCC → 3.3V or 5V on OpenRB
+GND → GND
+
+SCL → SCL (Pin D12)
+
+SDA → SDA (Pin D11)
 
 </div></div><!--EndFragment-->
 </body>
