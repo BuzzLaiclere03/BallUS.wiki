@@ -1,22 +1,22 @@
-# 🎥 Gimbus2000 – Page d'accueil
+# 🎥 Gimbus2000 – Home Page
 
-Bienvenue sur le wiki du **Gimbus2000**, un gimbal 3 axes intelligent et stable conçu par une équipe de l’Université de Sherbrooke.
+Welcome to the official wiki for **Gimbus2000**, a 3-axis intelligent and stable camera gimbal designed by a team of engineering students from Université de Sherbrooke.
 
-## 📚 Pages du projet
+## 📚 Project Pages
 
-- [🔩 Mécanique](./Mecanique.md)
-- [⚡ Électrique](./Electrique.md)
-- [💻 Informatique](./Informatique.md)
+- [🔩 Mechanical](./Mechanical.md)
+- [⚡ Electrical](./Electrical.md)
+- [💻 Software](./Software.md)
 
-## 🎯 Objectif
+## 🎯 Objective
 
-Le Gimbus2000 a pour but d’assurer une stabilisation efficace d’une caméra, même en mouvement, grâce à une combinaison d’ingénierie mécanique, de contrôle intelligent et de traitement d’image.
+Gimbus2000 aims to keep a camera stabilized and oriented in a fixed direction, regardless of the movement of its support, by combining mechanical engineering, smart motor control, and computer vision.
 
-## 🛠️ Technologies principales
+## 🛠️ Key Technologies
 
-- Dynamixel XM430, XL430
-- IMU GY-521
-- Raspberry Pi 5
-- Arduino OpenRB
-- Interface PySide6 (Qt for Python)
+- Dynamixel XM430, XL430 motors  
+- GY-521 IMU  
+- Raspberry Pi 5  
+- Arduino OpenRB  
+- PySide6-based GUI (Qt for Python)  
 - YOLOv8 (Ultralytics)
