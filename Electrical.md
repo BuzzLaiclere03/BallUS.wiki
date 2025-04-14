@@ -30,4 +30,32 @@
 
 ## 🧩 Assembly Instructions
 
-1. 
+1. Connect Dynamixel Motors
+Daisy-chain the motors
+
+Connect the motor cable to the DYNAMIXEL port on the OpenRB-150.
+
+2. Power Supply
+
+Put the jumper in the VIN(DXL) position on the OpenRB
+
+Connect a 12V regulated power supply to the VIN and GND pins of the OpenRB (green connector).
+
+
+3. USB Connection
+Plug a USB-C cable from your computer to the OpenRB-150 for:
+
+Uploading code
+
+Serial monitoring
+
+Power (for logic only — not sufficient for motors)
+
+4. IMU (e.g., GY-521)
+VCC → 3.3V or 5V on OpenRB
+
+GND → GND
+
+SCL → SCL (Pin D12)
+
+SDA → SDA (Pin D11)
