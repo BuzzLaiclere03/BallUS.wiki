@@ -15,6 +15,8 @@ The base provides a stable foundation for the entire system. It keeps the gimbal
 
 ### 🔹 Handle
 The handle connects the base to the moving structure. It houses the IMU and OpenRB controller. Its vertical orientation promotes balanced mass distribution and central integration.
+![image](https://github.com/user-attachments/assets/d5b27191-f4fb-4a6a-9ef4-11d977187713)
+
 
 - [Handle STL file](https://github.com/your-username/your-repo-name/blob/main/Gimbus%202000/Mecatronique/V4/Handle.stl)
 
