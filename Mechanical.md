@@ -25,8 +25,9 @@ The handle connects the base to the moving structure. It houses the IMU and Open
 ### 🔹 Arms
 The arms are responsible for movement on each axis. They are mounted in series to allow full 3D compensation. Their design provides ample clearance for free rotation.
 ![image](https://github.com/user-attachments/assets/de1c9b6b-4e9f-44e3-a589-517c630c7d11)
-![image](https://github.com/user-attachments/assets/841797ed-4a18-4d32-a004-2dc8f304d5ef)
 ![image](https://github.com/user-attachments/assets/bed39baa-44e4-4fc7-9331-9255ef9405aa)
+![image](https://github.com/user-attachments/assets/841797ed-4a18-4d32-a004-2dc8f304d5ef)
+
 
 
 
