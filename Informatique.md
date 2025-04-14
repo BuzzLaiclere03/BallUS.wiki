@@ -59,5 +59,5 @@
 
 ## 📉 Schéma bloc (vision, HMI, contrôle moteur)
 
-*(Insérer ici un diagramme bloc pour le traitement d’image et les communications)*
+![image](https://github.com/user-attachments/assets/76f49596-05ac-4cc3-912c-775d70f65f0a)
 
