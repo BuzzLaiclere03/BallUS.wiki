@@ -72,30 +72,28 @@ Data is received via serial connection to the Arduino, receive current motor ori
 
 
 ## 🧑‍💻 Arduino Code Deployment (OpenRB / Microcontroller)
-🚀 PlatformIO Installation Guide
-1. Install Visual Studio Code (VSCode)
-Download VSCode: Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the version that matches your operating system (Windows, macOS, or Linux).
+# 🚀 PlatformIO Installation Guide
 
-Install VSCode: Follow the installation instructions based on your OS.
+## 1. Install Visual Studio Code (VSCode)
 
-2. Install PlatformIO IDE Extension
-Open VSCode.
+- **Download VSCode**: Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the version that matches your operating system (Windows, macOS, or Linux).
+- **Install VSCode**: Follow the installation instructions based on your OS.
 
-Go to the Extensions view (click the Extensions icon on the left sidebar or press Ctrl+Shift+X).
+## 2. Install PlatformIO IDE Extension
 
-Search for PlatformIO: In the Extensions search bar, type PlatformIO.
+- **Open VSCode**.
+- **Go to the Extensions view**: Click the Extensions icon on the left sidebar or press `Ctrl+Shift+X`.
+- **Search for PlatformIO**: In the Extensions search bar, type `PlatformIO`.
+- **Install PlatformIO**: Click on the `PlatformIO IDE` extension and click **Install**. Once installed, restart VSCode.
 
-Install PlatformIO: Click on the PlatformIO IDE extension and click Install.
+## 3. Clone the GitHub Repository
 
-Once installed, restart VSCode.
-3. Clone the GitHub Repository
-To download the project from GitHub, you need to clone it to your local machine.
+To download the project from GitHub, clone it to your local machine.
 
-Open your terminal (Command Prompt on Windows, Terminal on macOS/Linux).
-
-Run the following command to clone the repository:
-
-git clone https://github.com/BuzzLaiclere03/BallUS.git
+- **Open your terminal**: (Command Prompt on Windows, Terminal on macOS/Linux).
+- **Run the following command** to clone the repository:
+  ```bash
+  git clone https://github.com/BuzzLaiclere03/BallUS.git
 
 4. Open the Project in VSCode with PlatformIO
 Once the repository is cloned, follow these steps to open the project in VSCode:
