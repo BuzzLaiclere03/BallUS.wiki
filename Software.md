@@ -138,16 +138,6 @@ To view debugging messages or interact with the microcontroller via the serial p
 
 * **Open the Serial Monitor**: Click the **Monitor** button in the bottom bar of PlatformIO to open the Serial Monitor.
 
-### 📤 Uploading Firmware to OpenRB (Arduino)
-
-1. Open the Arduino IDE or PlatformIO.
-2. Select the correct board configuration for the OpenRB (e.g., OpenRB-150 or similar).
-3. Connect the OpenRB to your computer via USB.
-4. Upload the main gimbal firmware, which includes:
-   - IMU data acquisition (using MPU6050)
-   - Motor control for Dynamixel motors
-   - Motor feedback and stabilization logic
-
 ## 🖥️ Raspberry Pi Setup (HMI & Camera Object Tracking)
 
 ### 📤 Setting up the HMI Interface on Raspberry Pi
