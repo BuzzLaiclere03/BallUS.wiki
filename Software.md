@@ -168,7 +168,7 @@ To view debugging messages or interact with the microcontroller via the serial p
 4. **Open project**
    Select "open project" in the menu and open the BallUS/HMI-GIMBALL/window.pyproject
 5. **Gimball setup**
-   Plug the gimball's arduino in the USB 3.0 du bas
+   Plug the gimball's arduino in the bottom USB 3.0(blue) 
 6. **Execute HMI**
    Press play
 
