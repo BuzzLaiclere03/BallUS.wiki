@@ -1,35 +1,34 @@
-# ⚡ Documentation technique – Électrique
+# ⚡ Electrical Documentation
 
-## ⚙️ 2.2.2 Système moteur
+## ⚙️ 2.2.2 Motor System
 
-- 3 servomoteurs Dynamixel :
-  - **Yaw** : XM430 (plus puissant)
-  - **Pitch** : XM430
-  - **Roll** : XL430
-- Contrôleur : OpenRB (compatibilité native Dynamixel)
+- 3 Dynamixel motors:
+  - **Yaw**: XM430 (most powerful, supports full structure)
+  - **Pitch**: XM430
+  - **Roll**: XL430 (smaller, only supports camera)
 
-### 🔢 Justification des choix
+### 🔢 Motor Selection Rationale
 
-- Dynamixel = encodeur intégré + contrôle précis
-- Couplage poids/puissance optimal
-- Calcul de couple effectué (axe de yaw)
+- Dynamixel: integrated encoder and controller
+- High precision and torque-to-weight ratio
+- Torque calculations confirmed yaw motor is adequately sized
 
-## 🎯 IMU GY-521
+## 🎯 IMU – GY-521
 
-- Combinaison gyroscope + accéléromètre
-- Positionnée horizontalement au sommet du manche
-- Librairie MPU6050_light utilisée pour simplifier le traitement
+- Combines gyroscope and accelerometer
+- Positioned horizontally at the top of the handle
+- Uses `MPU6050_light` library for easy access to Euler angles
 
-## 🔌 Alimentation et connexions
+## 🔌 Power & Communication
 
-- Alimentation commune pour les moteurs
-- Communication en série entre OpenRB et Raspberry Pi
+- Shared power for all motors
+- Serial communication between OpenRB and Raspberry Pi
 
-## 📊 Schéma bloc de la communication
+## 📊 Communication Block Diagram
 
-*(Insérer ici un schéma bloc illustrant la communication entre IMU, moteurs, OpenRB, et Raspberry Pi)*
+*(Insert a block diagram showing IMU, motors, controller, and Pi here)*
 
-## 📄 Ressources
+## 📄 Resources
 
-- Schéma électrique : [PDF à insérer](#)
-- Fiche technique moteurs : [Lien vers datasheet](#)
+- [Electrical Schematics (PDF)](#)
+- [Dynamixel Datasheets](#)
