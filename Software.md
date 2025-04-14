@@ -64,7 +64,8 @@ Data is sent at **10 Hz** via serial connection to the Arduino, which returns cu
 
 ## 📉 Vision & Communication Block Diagram
 
-*(Insert a visual block diagram showing vision system, angle calculation, and communication with motors)*
+![Communication (1)](https://github.com/user-attachments/assets/e90149f2-5fe9-4470-9f54-42598ad69daa)
+
 
 ## 🧑‍💻 Arduino Code Deployment (OpenRB / Microcontroller)
 
