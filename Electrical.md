@@ -70,6 +70,7 @@
 <div class="pointer-events-none relative left-[50%]! flex w-[100cqw] translate-x-[-50%] justify-center *:pointer-events-auto"><div class="tableContainer horzScrollShadows">
 
 IMU (e.g., GY-521) VCC → 3.3V or 5V on OpenRB
+
 GND → GND
 
 SCL → SCL (Pin D12)
