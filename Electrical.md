@@ -13,7 +13,7 @@
 - High precision and torque-to-weight ratio
 - Torque calculations confirmed yaw motor is adequately sized
 
-## 🎯 IMU – GY-521
+## 🎯 IMU – MP6050
 
 - Combines gyroscope and accelerometer
 - Positioned horizontally at the top of the handle
