@@ -25,8 +25,8 @@
 - Serial communication between OpenRB and Raspberry Pi
 
 ## 📊 Communication Block Diagram
+![S4](https://github.com/user-attachments/assets/321dc7bd-be89-4dfd-a2e4-b6fd9a07bee6)
 
-![image](https://github.com/user-attachments/assets/864b149b-3b55-4eb7-860a-3228a0b4ba5b)
 
 ## 🧩 Assembly Instructions
 
