@@ -34,7 +34,7 @@
 <h3 data-start="140" data-end="171" class="">🔧 Connect Dynamixel Motors</h3>
 <ul data-start="172" data-end="306">
 <li data-start="172" data-end="226" class="">
-<p data-start="174" data-end="226" class=""><strong data-start="174" data-end="189">Daisy-chain</strong> the motors if using more than one.</p>
+<p data-start="174" data-end="226" class=""><strong data-start="174" data-end="189">Daisy-chain</strong> the motors.</p>
 </li>
 <li data-start="227" data-end="306" class="">
 <p data-start="229" data-end="306" class="">Plug the motor cable into any <strong data-start="259" data-end="278">DYNAMIXEL (DXL)</strong> port on the <strong data-start="291" data-end="305">OpenRB-150</strong>.</p>
@@ -48,7 +48,6 @@
 </li>
 <li data-start="404" data-end="610" class="">
 <p data-start="406" data-end="610" class="">Connect a <strong data-start="416" data-end="446">12V regulated power supply</strong> to the <strong data-start="454" data-end="461">VIN</strong> and <strong data-start="466" data-end="473">GND</strong> pins of the OpenRB using the <strong data-start="503" data-end="531">green terminal connector</strong>.<br data-start="532" data-end="535">
-⚠️ Make sure your power supply meets current requirements for all motors.</p>
 </li>
 </ul>
 <hr data-start="612" data-end="615" class="">
