@@ -71,73 +71,72 @@ Data is received via serial connection to the Arduino, receive current motor ori
 ![Communication (1)](https://github.com/user-attachments/assets/e90149f2-5fe9-4470-9f54-42598ad69daa)
 
 
-🧑‍💻 Arduino Code Deployment (OpenRB / Microcontroller)
-🚀 PlatformIO Installation Guide
-1. Install Visual Studio Code (VSCode)
-Download VSCode: Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the version that matches your operating system (Windows, macOS, or Linux).
+# 🧑‍💻 Arduino Code Deployment (OpenRB / Microcontroller)
 
-Install VSCode: Follow the installation instructions based on your OS.
+## 🚀 PlatformIO Installation Guide
 
-2. Install PlatformIO IDE Extension
-Open VSCode.
+### 1. Install Visual Studio Code (VSCode)
 
-Go to the Extensions view: Click the Extensions icon on the left sidebar or press Ctrl+Shift+X.
+- **Download VSCode**: Go to the [Visual Studio Code website](https://code.visualstudio.com/) and download the version that matches your operating system (Windows, macOS, or Linux).
+- **Install VSCode**: Follow the installation instructions based on your OS.
 
-Search for PlatformIO: In the Extensions search bar, type PlatformIO.
+### 2. Install PlatformIO IDE Extension
 
-Install PlatformIO: Click on the PlatformIO IDE extension and click Install. Once installed, restart VSCode.
+- **Open VSCode**.
+- **Go to the Extensions view**: Click the Extensions icon on the left sidebar or press `Ctrl+Shift+X`.
+- **Search for PlatformIO**: In the Extensions search bar, type `PlatformIO`.
+- **Install PlatformIO**: Click on the `PlatformIO IDE` extension and click **Install**. Once installed, restart VSCode.
 
-3. Clone the GitHub Repository
+### 3. Clone the GitHub Repository
+
 To download the project from GitHub, clone it to your local machine.
 
-Open your terminal: (Command Prompt on Windows, Terminal on macOS/Linux).
+- **Open your terminal**: (Command Prompt on Windows, Terminal on macOS/Linux).
+- **Run the following command** to clone the repository:
 
-Run the following command to clone the repository:
+  ```bash
+  git clone https://github.com/BuzzLaiclere03/BallUS.git
 
-bash
-Copy
-Edit
-git clone https://github.com/BuzzLaiclere03/BallUS.git
-4. Open the Project in VSCode with PlatformIO
+### 4. Open the Project in VSCode with PlatformIO
+
 Once the repository is cloned, follow these steps to open the project in VSCode:
 
-Launch VSCode.
+1. Launch VSCode.
+2. **Open the Cloned Project**:
+   * Click on `File > Open Folder`.
+   * Navigate to the folder where the GitHub project was cloned and select it.
+   * VSCode will detect the `platformio.ini` file and automatically set up the project with PlatformIO settings.
 
-Open the Cloned Project: Click on File > Open Folder. Navigate to the folder where the GitHub project was cloned and select it. VSCode will detect the platformio.ini file and automatically set up the project with PlatformIO settings.
+### 5. Install Necessary Libraries
 
-5. Install Necessary Libraries
 To ensure the code runs smoothly, you may need to install libraries used by the project.
 
-Install Libraries via PlatformIO:
+1. **Install Libraries via PlatformIO**:
+   * Go to the PlatformIO Home tab (on the left sidebar in VSCode).
+   * Click **Libraries** in the PlatformIO interface.
+   * Search for any required libraries (e.g., `Dynamixel2Arduino.h`, `math.h`, `Wire.h`, `MPU6050_light.h`, and `cmath`).
+   * Click **Install** for each library.
+   * PlatformIO will handle the installation of libraries for you.
 
-Go to the PlatformIO Home tab (on the left sidebar in VSCode).
+### 6. Build the Project
 
-Click Libraries in the PlatformIO interface.
-
-Search for any required libraries (e.g., Dynamixel2Arduino.h, math.h, Wire.h, MPU6050_light.h, and cmath).
-
-Click Install for each library.
-
-PlatformIO will handle the installation of libraries for you.
-
-6. Build the Project
 Once everything is set up:
 
-Build the Code: Click the Build icon in the bottom bar of VSCode to compile the project.
+* **Build the Code**: Click the **Build** icon in the bottom bar of VSCode to compile the project.
 
-7. Upload to Your Microcontroller
+### 7. Upload to Your Microcontroller
+
 After successfully building the project, it's time to upload the code to your microcontroller (e.g., OpenRB):
 
-Connect Your Microcontroller to your computer via USB.
+1. **Connect Your Microcontroller** to your computer via USB.
+2. **Upload the Code**: Click the **Upload** button in PlatformIO to upload the code to the connected board. PlatformIO will automatically select the correct port and upload the firmware to your device.
+3. **Check for Errors**: If there are any errors, they will be displayed in the Terminal window at the bottom. Address any missing dependencies or issues as needed.
 
-Upload the Code: Click the Upload button in PlatformIO to upload the code to the connected board. PlatformIO will automatically select the correct port and upload the firmware to your device.
+### 8. Open the Serial Monitor
 
-Check for Errors: If there are any errors, they will be displayed in the Terminal window at the bottom. Address any missing dependencies or issues as needed.
-
-8. Open the Serial Monitor
 To view debugging messages or interact with the microcontroller via the serial port:
 
-Open the Serial Monitor: Click the Monitor button in the bottom bar of PlatformIO to open the Serial Monitor.
+* **Open the Serial Monitor**: Click the **Monitor** button in the bottom bar of PlatformIO to open the Serial Monitor.
 
 ### 📤 Uploading Firmware to OpenRB (Arduino)
 
