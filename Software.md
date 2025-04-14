@@ -148,11 +148,29 @@ To view debugging messages or interact with the microcontroller via the serial p
    - Make sure you have a stable internet connection (via WiFi or Ethernet).
 
 2. **Install Required Software:**
-   Open a terminal on your Raspberry Pi and install Python 3 along with the necessary libraries:
+   Open a terminal on your Raspberry Pi and install Python 3 along with the necessary libraries, and QtCreator:
    ```bash
    sudo apt update
    sudo apt install python3 python3-pip python3-opencv
+   sudo apt install qtCreator
    sudo apt install libopencv-dev
+   sudo apt install PySide6
+   sudo apt install libcamera
+   sudo apt install serial
+   sudo apt install matplotlib
+   sudo apt install threading
+   sudo apt install ultralytics
+   sudo apt install numpy
+3. **Open QtCreator**
+   In a terminal
+   ```bash
+   qtcreator
+4. **Open project**
+   Select "open project" in the menu and open the BallUS/HMI-GIMBALL/window.pyproject
+5. **Gimball setup**
+   Plug the gimball's arduino in the USB 3.0 du bas
+6. **Execute HMI**
+   Press play
 
 
 
