@@ -18,5 +18,6 @@ Gimbus2000 aims to keep a camera stabilized and oriented in a fixed direction, r
 - GY-521 IMU  
 - Raspberry Pi 5  
 - Arduino OpenRB  
+- 7" Waveshare HDMI Capacitive Touchscreen LCD (C)** – 1024×600 resolution, IPS display, low power consumption, with HDMI interface (SKU: 11199).
 - PySide6-based GUI (Qt for Python)  
 - YOLOv8 (Ultralytics)
