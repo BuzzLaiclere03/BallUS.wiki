@@ -1,6 +1,8 @@
 # 🎥 Gimbus2000 – Home Page
 
 Welcome to the official wiki for **Gimbus2000**, a 3-axis intelligent and stable camera gimbal designed by a team of engineering students from Université de Sherbrooke.
+![image](https://github.com/user-attachments/assets/354e1b91-28d6-4bcf-9f2a-0ed52876fac6)
+
 
 ## 📚 Project Pages
 
