@@ -1,26 +1,35 @@
-# ⚡ Sous-système Électrique
+# ⚡ Documentation technique – Électrique
 
-## 🔌 Schéma électrique
+## ⚙️ 2.2.2 Système moteur
 
-*Inclure ici une image du schéma électrique ou un lien vers un fichier KiCad/Altium*
+- 3 servomoteurs Dynamixel :
+  - **Yaw** : XM430 (plus puissant)
+  - **Pitch** : XM430
+  - **Roll** : XL430
+- Contrôleur : OpenRB (compatibilité native Dynamixel)
 
-## 🔋 Alimentation
+### 🔢 Justification des choix
 
-- Batterie LiPo 3S 11.1V
-- Régulateurs de tension (5V, 3.3V)
-- Protections (fusibles, TVS)
+- Dynamixel = encodeur intégré + contrôle précis
+- Couplage poids/puissance optimal
+- Calcul de couple effectué (axe de yaw)
 
-## 📦 Composants principaux
+## 🎯 IMU GY-521
 
-| Composant | Référence | Fonction |
-|----------|------------|----------|
-| MCU | STM32F4 | Contrôle |
-| IMU | MPU6050 | Mesure d'orientation |
-| Drivers moteurs | DRV8313 | Contrôle brushless |
+- Combinaison gyroscope + accéléromètre
+- Positionnée horizontalement au sommet du manche
+- Librairie MPU6050_light utilisée pour simplifier le traitement
 
-## 📄 Documents liés
+## 🔌 Alimentation et connexions
 
-- Schéma électrique (PDF)
-- PCB Layout
-- Datasheets
+- Alimentation commune pour les moteurs
+- Communication en série entre OpenRB et Raspberry Pi
 
+## 📊 Schéma bloc de la communication
+
+*(Insérer ici un schéma bloc illustrant la communication entre IMU, moteurs, OpenRB, et Raspberry Pi)*
+
+## 📄 Ressources
+
+- Schéma électrique : [PDF à insérer](#)
+- Fiche technique moteurs : [Lien vers datasheet](#)
