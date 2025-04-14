@@ -28,8 +28,6 @@
 ![S4](https://github.com/user-attachments/assets/321dc7bd-be89-4dfd-a2e4-b6fd9a07bee6)
 
 
-## 🧩 Assembly Instructions
-
 <html>
 <body>
 <!--StartFragment--><h2 data-start="104" data-end="138" class="">⚡ Electrical Setup Instructions</h2>
